@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu & Orders — SweetHome Confectionery</title>
+
+  <!-- Link to main CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Font Awesome for social icons and decorative icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pVnu1H/0s6A6KkP7KqG9K9eQp/EcooAqPvX3m0A3b7t7HfWJd5V2uN+4LQ2eK5d4L+wVfM8r9mOUL6h2+zYlXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <!-- <header> is a semantic element used to group site branding and main navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo linking to homepage -->
+      <a href="index.html" class="logo">
+        <img src="images/logo4.png" alt="DoceLar logo">
+      </a>
+
+      <!-- Main navigation using <nav> for semantic clarity -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html" aria-current="page">Menu & Orders</a> <!-- aria-current="page" helps screen readers know the current page -->
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <!-- <main> should contain the main content of the page -->
+  <main class="container">
+    <!-- Page title and introductory description -->
+    <h1>Menu & Services</h1>
+    <p>Discover our bespoke selection of cakes, cupcakes, desserts and decorative services.</p>
+    <p>For custom requests or event orders, please use our contact page to get in touch.</p>
+
+    <!--  SECTION -->
+    <!-- Using <section> to semantically group related content -->
+    <section class="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Orders</h2> <!-- aria-labelledby connects heading with section for accessibility -->
+      
+      <!-- Grid layout for multiple order cards -->
+      <div class="grid">
+        <!-- Individual order card -->
+        <div class="card">
+          <img src="images/smallcake1.png" alt="Small cake 8–10 servings">
+          <h3>Small Cake (8–10 servings)</h3>
+          <p>From €35 Simple personalisation</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="card">
+          <img src="images/mediumcake2.png" alt="Medium cake 20 servings">
+          <h3>Medium Cake (20 servings)</h3>
+          <p>From €70 Custom design available</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="card">
+          <img src="images/cupcake1.png" alt="Box of 12 cupcakes">
+          <h3>Box of 12 Cupcakes</h3>
+          <p>From €20 Assorted flavours</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" aria-labelledby="products-title">
+      <h2 id="products-title">Our Products</h2>
+
+      <!-- Grid layout for individual product cards -->
+      <div class="grid products-grid">
+        <div class="product-card">
+          <img src="images/chocolate1.png" alt="Chocolate Fudge Cake">
+          <h3>Chocolate Fudge Cake</h3>
+          <p>Rich and moist chocolate layers with creamy ganache.</p>
+          <p>From €30</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="product-card">
+          <img src="images/vanilla1.png" alt="Vanilla Strawberry Cake">
+          <h3>Vanilla Strawberry Cake</h3>
+          <p>Fluffy vanilla sponge with strawberry cream filling.</p>
+          <p>From €30</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="product-card">
+          <img src="images/redvelvet1.png" alt="Red Velvet Cupcakes">
+          <h3>Red Velvet Cupcakes</h3>
+          <p>Classic cupcakes with smooth cream cheese frosting.</p>
+          <p>From €5</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="product-card">
+          <img src="images/lemon1.png" alt="Lemon Tart">
+          <h3>Lemon Tart</h3>
+          <p>Buttery crust filled with zesty lemon cream.</p>
+          <p>From €30</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="product-card">
+          <img src="images/raspaberry1.png" alt="Raspberry Cheesecake">
+          <h3>Raspberry Cheesecake</h3>
+          <p>Velvety cheesecake topped with raspberry coulis.</p>
+          <p>From €30</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+
+        <div class="product-card">
+          <img src="images/macarons1.png" alt="Assorted Macarons">
+          <h3>Assorted Macarons</h3>
+          <p>Colorful, delicate, and bursting with flavor.</p>
+          <p>From €15</p>
+          <a href="contact.html" class="btn-order">Order Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  FOOTER -->
+  <!-- <footer> is used to group site-wide footer content -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Footer section with company info -->
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer section with quick links -->
+      <div class="footer-section">
+        <h3>Home & Menu</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer section with social media links -->
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer bottom note -->
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> SweetHome Bakery | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript file -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>

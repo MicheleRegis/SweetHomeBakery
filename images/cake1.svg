@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" rx="10" fill="#fff7f9"/>
+  <g transform="translate(20,16)">
+    <rect width="160" height="40" rx="8" fill="#f7c8d9"/>
+    <rect y="40" width="160" height="24" rx="8" fill="#f0b3cf"/>
+    <text x="12" y="28" font-family="Georgia" font-size="14" fill="#8c2b4a">Bolo Rosa Floral</text>
+  </g>
+</svg>

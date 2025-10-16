@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — SweetHome Bakery</title>
+
+  <!-- Main CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- SEO Meta Description -->
+  <meta name="description" content="Learn more about SweetHome Bakery — handcrafted desserts, authentic flavors, and a passion for creating unforgettable moments.">
+</head>
+<body>
+  <!--  HEADER -->
+  <!-- <header> is used to group site branding and main navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo linking to homepage -->
+      <a href="index.html" class="logo">
+        <img src="images/logo4.png" alt="DoceLar logo">
+      </a>
+
+      <!-- Main navigation menu -->
+      <!-- aria-current="page" indicates the active page for screen readers -->
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu & Orders</a>
+        <a href="about.html" aria-current="page">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <!-- <main> contains the main content of the page -->
+  <main class="container">
+    <article class="about">
+      <!-- Main heading for the page -->
+      <h1>About SweetHome Bakery</h1>
+      <p>
+        SweetHome Bakery was born from a deep passion for homemade flavors and the joy of celebrating life’s special moments. 
+        Founded by a professional pastry chef with over a decade of experience, our mission is to craft desserts that 
+        elegantly blend tradition, creativity, and modern aesthetics.
+      </p>
+
+      <!-- Philosophy Section -->
+      <h2>Our Philosophy</h2>
+      <!-- Using <ul> to semantically list values -->
+      <ul>
+        <li>Only the finest, high-quality ingredients</li>
+        <li>Authentic small-batch craftsmanship</li>
+        <li>Warm, personalized customer service</li>
+      </ul>
+
+      <!-- Bakery Environment Section -->
+      <!-- Using <section> to group related content -->
+      <section class="bakery-photo">
+        <h2>Our Bakery</h2>
+        <!-- Image with descriptive alt text for accessibility -->
+        <img src="images/store1.png" alt="SweetHome Bakery interior" class="photo-effect">
+        <p>Step into our cozy bakery and experience the perfect blend of warmth, aromas, and creativity.</p>
+      </section>
+
+      <!-- Team Section -->
+      <section class="team">
+        <h2>Meet Our Team</h2>
+        <!-- Grid layout for team members -->
+        <div class="team-grid">
+          <!-- Individual team member -->
+          <div class="team-member">
+            <img src="images/head.png" alt="Chef Maria" class="team-photo">
+            <h3>Maria Silva</h3>
+            <p>Head Pastry Chef over 10 years crafting exquisite desserts</p>
+          </div>
+          <div class="team-member">
+            <img src="images/pastries.png" alt="Chef João" class="team-photo">
+            <h3>João Costa</h3>
+            <p>Baker & Artisan of bread and pastries</p>
+          </div>
+          <div class="team-member">
+            <img src="images/confection.png" alt="Chef Ana" class="team-photo">
+            <h3>Ana Pereira</h3>
+            <p>Chocolate & Confectionery Specialist</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <!-- Optional: You can add a <footer> here for consistency across pages -->
+
+</body>
+</html>
+
+
+   <!-- Footer -->
+  <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <ul>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Home & Menu</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Our Menu</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> SweetHome Bakery | All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Adicione este link no <head> do seu HTML -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- JavaScript -->
+ <script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+

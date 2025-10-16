@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SweetHome Bakery</title>
+  <meta name="description" content="SweetHome Bakery — A boutique artisan bakery offering bespoke cakes, handcrafted desserts, and local delivery for every occasion.">
+  
+  <!-- Link to main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Site Header with logo and navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo linking to homepage -->
+      <a href="index.html" class="logo" aria-label="SweetHome homepage">
+        <img src="images/logo4.png" alt="SweetHome Bakery logo">
+      </a>
+
+      <!-- Main navigation menu -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu & Orders</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero section with background video and main call to action -->
+    <section class="hero" role="region" aria-labelledby="hero-title"> 
+      <video autoplay muted loop class="video-background"> 
+        <source src="images/menu1.mp4" type="video/mp4"> 
+      </video> 
+
+      <div class="hero-text"> 
+        <h1 id="hero-title">Welcome to SweetHome Bakery</h1> 
+        <h2>Where Every Slice Tells a Story</h2> 
+        <p class="lead">
+          We craft bespoke cakes, traditional pastries, and elegant desserts made fresh to order with premium ingredients and a personal touch.
+        </p> 
+        <a class="cta" href="menu.html">Explore Our Menu</a> 
+      </div>
+    </section>
+
+    <!-- Features section highlighting bakery's unique qualities -->
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title">What Makes SweetHome Different</h2>
+      <div class="grid">
+        <article>
+          <img src="images/handmade1.png" alt="Icon representing handmade baking">
+          <h3>Handcrafted Perfection</h3>
+          <p>Made in small batches with carefully selected ingredients for exceptional taste and quality.</p>
+        </article>
+        <article>
+          <img src="images/delivery1.png" alt="Icon representing delivery service">
+          <h3>Fresh Local Delivery</h3>
+          <p>We deliver throughout the local area using eco-friendly packaging to keep your treats safe and fresh.</p>
+        </article>
+        <article>
+          <img src="images/custom1.png" alt="Icon representing custom cake design">
+          <h3>Fully Customisable</h3>
+          <p>From elegant wedding cakes to themed birthday creations designed exclusively for your special moments.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery section showcasing products -->
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Our exclusivities</h2>
+      <div class="grid gallery-grid">
+        <figure>
+          <img src="images/cake11.png" alt="Floral pink celebration cake">
+          <figcaption>Floral Pink Celebration Cake</figcaption>
+        </figure>
+        <figure>
+          <img src="images/cake22.png" alt="Rustic fruit and nut cake">
+          <figcaption>Rustic Fruit & Nut Cake</figcaption>
+        </figure>
+        <figure>
+          <img src="images/cake33.png" alt="Assorted mini entremets">
+          <figcaption>Assorted Mini Entremets</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with site info and social links -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Home & Menu</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <!-- Social media icons -->
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> SweetHome Bakery | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main JavaScript file -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>
+

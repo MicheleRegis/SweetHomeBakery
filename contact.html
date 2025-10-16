@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — SweetHome Bakery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo4.png" alt="DoceLar logo">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu & Orders</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container contact-container">
+    <div class="form-section">
+      <h1>Contact Us for Orders</h1>
+      <p>Please fill out the form below. All fields are mandatory.</p>
+
+      <!-- Contact Form -->
+      <form id="contactForm" novalidate>
+        <!-- Full Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g., Maria Silva" required aria-required="true">
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="e.g., 899778986" inputmode="tel" required aria-required="true">
+
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="mail@example.com" required aria-required="true">
+
+        <!-- Message / Order Details -->
+        <label for="message">Order Details</label>
+        <textarea id="message" name="message" rows="5" placeholder="Describe what you’d like..." required aria-required="true"></textarea>
+
+        <!-- Error Messages -->
+        <div id="formErrors" role="alert" aria-live="polite" class="form-errors"></div>
+
+        <!-- Form Buttons -->
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send</button>
+          <button type="reset" class="btn btn-secondary">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="image-section">
+      <img src="images/contact.png" alt="Sweet cake" class="decor-image">
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Home & Menu</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> SweetHome Bakery | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Atualiza o ano automaticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('contactForm');
+    const errorsContainer = document.getElementById('formErrors');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+      errorsContainer.innerHTML = '';
+
+      const name = form.name.value.trim();
+      const phone = form.phone.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      let errors = [];
+
+      // Validate full name
+      if (!name) errors.push("Full name is required.");
+      else if (!/^[A-Za-zÀ-ÖØ-öø-ÿ\s]+$/.test(name)) errors.push("Name must contain only letters and spaces.");
+
+      // Validate phone: numeric only, 9 or 10 digits
+      const phoneCleaned = phone.replace(/\D/g, '');
+      if (!/^\d{9,10}$/.test(phoneCleaned)) {
+        errors.push("Phone number must contain only numbers and be 9 or 10 digits long.");
+      }
+
+      // Validate email
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        errors.push("Valid email is required.");
+      }
+
+      // Validate message
+      if (!message) errors.push("Order details cannot be empty.");
+
+      // Show errors or simulate submission
+      if (errors.length > 0) {
+        errorsContainer.innerHTML = errors.map(e => `<p>${e}</p>`).join('');
+        return;
+      }
+
+      alert("Thank you! Your order has been sent successfully.");
+      form.reset();
+    });
+  </script>
+</body>
+</html>
+
